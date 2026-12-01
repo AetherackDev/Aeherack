@@ -1,6 +1,6 @@
 {
-  "version": "1.55.3",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.3.zip",
-  "sha256": "cf26ebfa73a8e943fc76e5fa6cacbe2fa0e47582e484ca6d06c4d1b53321cf23",
-  "notes": "Manager 1.55.3: reset-profit button on the total profit bar"
+  "version": "1.55.4",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.4.zip",
+  "sha256": "416adcdd6b9709971602f63c8e8e9d4cef262d3502b99733415854de43f8aa23",
+  "notes": "Script 6.6.1 / Manager 1.55.4: follow the game's custom key bindings"
 }
