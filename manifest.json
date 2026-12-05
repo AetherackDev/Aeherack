@@ -1,6 +1,6 @@
 {
-  "version": "1.55.6",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.6.zip",
-  "sha256": "13898763dd040912d3b3a416194c4dc01b91db348dc54ad9de3fe3bc6969028c",
-  "notes": "Script 6.6.3 / Manager 1.55.6: daily-kind map may be unvisited, walk there"
+  "version": "1.55.7",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.7.zip",
+  "sha256": "e478ca026a96342f62a27b209746183a43237afb3760366f403cb8c20621be94",
+  "notes": "Script 6.6.4 / Manager 1.55.7: daily-kind off returns to the chosen map"
 }
