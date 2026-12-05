@@ -1,6 +1,6 @@
 {
-  "version": "1.55.7",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.7.zip",
-  "sha256": "e478ca026a96342f62a27b209746183a43237afb3760366f403cb8c20621be94",
-  "notes": "Script 6.6.4 / Manager 1.55.7: daily-kind off returns to the chosen map"
+  "version": "1.55.8",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.8.zip",
+  "sha256": "08b71838404fe4eeafe63553df783c07459e8feee755b599f2cdc0aee936cbe2",
+  "notes": "Script 6.6.5 / Manager 1.55.8: arrows per map"
 }
