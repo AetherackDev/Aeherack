@@ -1,6 +1,6 @@
 {
-  "version": "1.56.5",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.56.5.zip",
-  "sha256": "2249c7ec8bd7d5026eb2af599ff67bcfd4d0422a098609e46cc39328115cce3f",
-  "notes": "Script 6.7.1 / Manager 1.56.5: fix town deadlock after map change"
+  "version": "1.56.6",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.56.6.zip",
+  "sha256": "bc16f8e93ffde12f93eebd2b127ca6b9a9916a6fcaaac0d8a6ac9215b41ca067",
+  "notes": "Script 6.7.2 / Manager 1.56.6: set arrows for the destination before warping"
 }
