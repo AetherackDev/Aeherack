@@ -1,6 +1,6 @@
 {
-  "version": "1.55.9",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.9.zip",
-  "sha256": "125f108ab0e724af39b4413517089a23aa4ff128ad1b277394bcb254279e3799",
-  "notes": "Manager 1.55.9: damage-type picker popup"
+  "version": "1.56.0",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.56.0.zip",
+  "sha256": "dcd7b5bc7a346c9ad694554492979b68035dbe3eac42b9d0a20d5286ab7c654a",
+  "notes": "Script 6.6.6 / Manager 1.56.0: arrow-per-map quick-fill buttons"
 }
