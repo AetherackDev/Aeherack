@@ -1,6 +1,6 @@
 {
-  "version": "1.55.4",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.4.zip",
-  "sha256": "416adcdd6b9709971602f63c8e8e9d4cef262d3502b99733415854de43f8aa23",
-  "notes": "Script 6.6.1 / Manager 1.55.4: follow the game's custom key bindings"
+  "version": "1.55.5",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.5.zip",
+  "sha256": "f3fbe3b2cd08a66c09fe18c49f8109c3144ef27ef1e4c5ebd9ceb2d1c8a1bd70",
+  "notes": "Script 6.6.2 / Manager 1.55.5: daily damage-type maps, clean map names"
 }
