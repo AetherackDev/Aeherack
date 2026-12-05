@@ -1,6 +1,6 @@
 {
-  "version": "1.55.5",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.5.zip",
-  "sha256": "f3fbe3b2cd08a66c09fe18c49f8109c3144ef27ef1e4c5ebd9ceb2d1c8a1bd70",
-  "notes": "Script 6.6.2 / Manager 1.55.5: daily damage-type maps, clean map names"
+  "version": "1.55.6",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.55.6.zip",
+  "sha256": "13898763dd040912d3b3a416194c4dc01b91db348dc54ad9de3fe3bc6969028c",
+  "notes": "Script 6.6.3 / Manager 1.55.6: daily-kind map may be unvisited, walk there"
 }
