@@ -1,6 +1,6 @@
 {
-  "version": "1.56.3",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.56.3.zip",
-  "sha256": "2641cc216fbf9bcb70d5416db7c205b66ab233a4b58f142fae75339bc9975abb",
-  "notes": "Script 6.6.9 / Manager 1.56.3: close the quiver open-result dialog"
+  "version": "1.56.4",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.56.4.zip",
+  "sha256": "e9fb2f1370ab31f96fe51172c56dfa362d2366b07104bc177dfa51f6eb7206b1",
+  "notes": "Script 6.7.0 / Manager 1.56.4: leave town sub-maps before other checks"
 }
