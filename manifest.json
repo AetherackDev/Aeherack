@@ -1,6 +1,6 @@
 {
-  "version": "1.56.1",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.56.1.zip",
-  "sha256": "76eb02eb92513be396dfc874bfed1e0c08db5df0c9c51ae89abf537a61922cff",
-  "notes": "Script 6.6.7 / Manager 1.56.1: buy the map's quiver when missing"
+  "version": "1.56.2",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.56.2.zip",
+  "sha256": "898b08846ac5ed92e76ba7f9fade5e8496617f745978428a549889be5100fd47",
+  "notes": "Script 6.6.8 / Manager 1.56.2: buy only quivers on the arrow trip"
 }
