@@ -1,6 +1,6 @@
 {
-  "version": "1.56.0",
-  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.56.0.zip",
-  "sha256": "dcd7b5bc7a346c9ad694554492979b68035dbe3eac42b9d0a20d5286ab7c654a",
-  "notes": "Script 6.6.6 / Manager 1.56.0: arrow-per-map quick-fill buttons"
+  "version": "1.56.1",
+  "url": "https://raw.githubusercontent.com/AetherackDev/Aeherack/main/releases/aetherack-manager-1.56.1.zip",
+  "sha256": "76eb02eb92513be396dfc874bfed1e0c08db5df0c9c51ae89abf537a61922cff",
+  "notes": "Script 6.6.7 / Manager 1.56.1: buy the map's quiver when missing"
 }
